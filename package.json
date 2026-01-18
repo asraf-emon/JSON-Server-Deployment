@@ -1,0 +1,12 @@
+{
+  "name": "contact-app-backend",
+  "version": "1.0.0",
+  "description": "JSON Server for Contact App",
+  "main": "index.js",
+  "scripts": {
+    "start": "json-server --watch db.json --port $PORT --host 0.0.0.0"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
